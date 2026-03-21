@@ -18,3 +18,4 @@ minu
 vopmn
 dent
 ending
+winni
