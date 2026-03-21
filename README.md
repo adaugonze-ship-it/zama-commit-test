@@ -14,3 +14,4 @@ rent
 poloim
 eterf
 polrrth
+minu
